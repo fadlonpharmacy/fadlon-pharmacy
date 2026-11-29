@@ -96,3 +96,5 @@
 - [صيدلية الربوة أكتوبر الجديدة: كل اللي محتاج تعرفه](https://fadlonpharmacy.github.io/fadlon-pharmacy/rabwa-pharmacy-new-october.html)
 - [خدمات صيدلية فضلون: كل اللي بنقدمه](https://fadlonpharmacy.github.io/fadlon-pharmacy/pharmacy-services-list.html)
 - [Fadlon Pharmacy overview page](https://fadlonpharmacy.github.io/fadlon-pharmacy/welcome.html)
+- [Health topics hub](https://fadlonpharmacy.github.io/fadlon-pharmacy/health-topics.html)
+- [Contact](https://fadlonpharmacy.github.io/fadlon-pharmacy/contact-us.html)
