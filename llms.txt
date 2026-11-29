@@ -95,3 +95,4 @@
 - [شراب ولا أقراص للأطفال: إزاي تختار](https://fadlonpharmacy.github.io/fadlon-pharmacy/kids-syrup-or-tablet.html)
 - [صيدلية الربوة أكتوبر الجديدة: كل اللي محتاج تعرفه](https://fadlonpharmacy.github.io/fadlon-pharmacy/rabwa-pharmacy-new-october.html)
 - [خدمات صيدلية فضلون: كل اللي بنقدمه](https://fadlonpharmacy.github.io/fadlon-pharmacy/pharmacy-services-list.html)
+- [Fadlon Pharmacy overview page](https://fadlonpharmacy.github.io/fadlon-pharmacy/welcome.html)
