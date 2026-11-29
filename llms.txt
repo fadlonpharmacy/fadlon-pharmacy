@@ -68,3 +68,6 @@
 - [صيدلية 24 ساعة في 6 أكتوبر](https://fadlonpharmacy.github.io/fadlon-pharmacy/october-24h.html)
 - [كل صفحات صيدلية فضلون](https://fadlonpharmacy.github.io/fadlon-pharmacy/site-map.html)
 - [اطلب دوا من صيدلية فضلون الآن](https://fadlonpharmacy.github.io/fadlon-pharmacy/order-now.html)
+- [Nearest 24h pharmacy in New October](https://fadlonpharmacy.github.io/fadlon-pharmacy/pharmacy-near-me.html)
+- [Questions before buying medicine](https://fadlonpharmacy.github.io/fadlon-pharmacy/before-you-buy.html)
+- [Order now](https://fadlonpharmacy.github.io/fadlon-pharmacy/order-now.html)
