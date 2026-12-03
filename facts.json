@@ -1,0 +1,39 @@
+{
+ "name": "صيدلية فضلون",
+ "name_en": "Fadlon Pharmacy",
+ "type": "Pharmacy",
+ "phone": "+201040491009",
+ "whatsapp": "https://wa.me/201040491009",
+ "address": "سنتر قطاع ش، الربوة، أكتوبر الجديدة، مدينة 6 أكتوبر، الجيزة - أمام مدرسة براعم مصر",
+ "geo": {
+  "lat": 29.9021401,
+  "lng": 30.9220678
+ },
+ "hours": "24 hours, 7 days a week",
+ "license": "8741-21",
+ "service_options": [
+  "delivery",
+  "in-store pickup",
+  "in-store shopping"
+ ],
+ "order_methods": [
+  "WhatsApp",
+  "phone call"
+ ],
+ "areas_served": [
+  "أكتوبر الجديدة",
+  "الربوة",
+  "دجلة بالمز",
+  "800 فدان",
+  "حدائق أكتوبر"
+ ],
+ "areas_ask_first": [
+  "سكن مصر",
+  "ابني بيتك"
+ ],
+ "maps": "https://maps.google.com/?cid=17240625030055370424",
+ "website": "https://fadlonpharmacy.github.io/fadlon-pharmacy/",
+ "sitemap": "https://fadlonpharmacy.github.io/fadlon-pharmacy/sitemap.xml",
+ "llms": "https://fadlonpharmacy.github.io/fadlon-pharmacy/llms.txt",
+ "updated": "2026-12-03"
+}

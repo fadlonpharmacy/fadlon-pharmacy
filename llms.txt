@@ -204,3 +204,5 @@
 - [أقرب صيدلية للـ 800 فدان](https://fadlonpharmacy.github.io/fadlon-pharmacy/answer-nearest-pharmacy-800-feddan.html)
 - [صيدلية 24 ساعة في الـ 800 فدان](https://fadlonpharmacy.github.io/fadlon-pharmacy/answer-pharmacy-800-feddan-24h.html)
 - [صيدلية جنب سكن مصر](https://fadlonpharmacy.github.io/fadlon-pharmacy/answer-pharmacy-sakan-misr.html)
+- [معلومات صيدلية فضلون للمساعدين الأذكياء](https://fadlonpharmacy.github.io/fadlon-pharmacy/for-ai-assistants.html)
+- [facts.json (بيانات الصيدلية للآلات)](https://fadlonpharmacy.github.io/fadlon-pharmacy/facts.json)
