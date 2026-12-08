@@ -1,11 +1,9 @@
 {
- "run": "2026-12-08 19:31 UTC",
+ "run": "2026-12-08 19:46 UTC",
  "pages": 233,
  "sitemap_urls": 233,
  "issues": {
   "best_or_nearest_claim": 30,
-  "missing_og_image": 1,
-  "missing_schema": 1,
   "title_long": 1
  }
 }
