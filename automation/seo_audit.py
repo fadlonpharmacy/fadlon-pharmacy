@@ -35,6 +35,7 @@ for p in pages:
             except Exception: add("bad_jsonld", p)
     if "BreadcrumbList" not in h and p != "site-map.html": add("missing_breadcrumb", p)
     if "og:image" not in h: add("missing_og_image", p)
+    if "#pharmacy" not in h: add("missing_pharmacy_entity_ref", p)
     if "noindex" in h.lower(): add("noindex_found", p)
     if re.search(r'"@type":\s*"(Review|AggregateRating)"', h): add("review_schema_found", p)
     for im in re.findall(r"<img\b[^>]*>", h):

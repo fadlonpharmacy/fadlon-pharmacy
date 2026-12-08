@@ -46,3 +46,6 @@ MANUAL = needs a person or a login, listed with who owns it.
 - Phone shown is only 01040491009 / +20 10 40491009.
 - No "nearest" or "best" claims (الأقرب، الأفضل، أحسن).
 - No competitor names, no review schema (Review, AggregateRating).
+
+## Local SEO skills
+The 10 local SEO skills are in `automation/skills/` (index in README.md there). Data logs: `automation/data/`.
