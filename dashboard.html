@@ -17,13 +17,13 @@ fetch('dashboard-data/data.json').then(r=>r.json()).then(d=>{
 const m=document.getElementById('m');document.getElementById('up').textContent='آخر تحديث: '+d.updated+' | '+d.note;
 const cards=a=>'<div class="grid">'+a.map(c=>'<div class="card"><div class="l">'+c.label+'</div><div class="v'+(c.value==='غير متاح'?' na':'')+'">'+c.value+'</div><div class="s">'+(c.as_of?c.as_of+' | ':'')+c.source+'</div></div>').join('')+'</div>';
 const sec=(t,h)=>m.insertAdjacentHTML('beforeend','<section><h2>'+t+'</h2>'+h+'</section>');
-sec('أهم ٥ أرقام',cards(d.top5.map(t=>({label:t.n+'. '+t.label,value:t.value,as_of:t.as_of,source:t.source+' | تحديث: '+t.update}))));
+sec('أهم الأرقام',cards(d.top5.map(t=>({label:t.n+'. '+t.label,value:t.value,as_of:t.as_of,source:t.source+' | تحديث: '+t.update}))));
 sec('1. الموقع على جوجل',cards(d.site)+cards(d.search_console));
 sec('2. الجمهور والمنصات',cards(d.audience));
 const days=Object.keys(d.ranks[0].r);
 const cls=v=>v==='1'?'r1':(v==='2'||v==='3')?'r2':'rx';
 sec('3. ترتيب الخريطة (1 هو الأحسن)','<table><tr><th>البحث</th>'+days.map(x=>'<th>'+x+'</th>').join('')+'</tr>'+d.ranks.map(k=>'<tr><td>'+k.kw+'</td>'+days.map(x=>'<td class="'+cls(k.r[x])+'">'+k.r[x]+'</td>').join('')+'</tr>').join('')+'</table><div class="src">'+d.ranks_source+'</div>');
 sec('4. الكلمات الأكثر بحثا','<table><tr><th>الكلمة</th><th>بحث شهريا</th><th>صعوبة</th></tr>'+d.keywords.map(k=>'<tr><td>'+k.kw+'</td><td>'+k.vol+'</td><td>'+k.kd+'</td></tr>').join('')+'</table><div class="src">'+d.keywords_source+'</div>');
-sec('5. لوحة المحتوى: اتنشر فين ومتى','<table><tr><th>المحتوى</th><th>فين</th><th>متى</th><th>علامة الذكاء الاصطناعي</th></tr>'+d.content.map(c=>'<tr><td>'+c.item+'</td><td>'+c.where+'</td><td>'+c.when+'</td><td>'+c.ai_label+'</td></tr>').join('')+'</table><div class="src">'+d.content_source+'</div>');
+sec('5. لوحة المحتوى: اتنشر فين ومتى','<table><tr><th>المحتوى</th><th>فين</th><th>متى</th><th>علامة الذكاء الاصطناعي</th><th>الهدف</th></tr>'+d.content.map(c=>'<tr><td>'+c.item+'</td><td>'+c.where+'</td><td>'+c.when+'</td><td>'+c.ai_label+'</td><td>'+c.goal+'</td></tr>').join('')+'</table><div class="src">'+d.content_source+'</div>');
 });
 </script></body></html>
