@@ -1,0 +1,28 @@
+<!DOCTYPE html>
+<html lang="ar" dir="rtl"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
+<meta name="robots" content="noindex,nofollow"><title>لوحة أرقام صيدلية فضلون</title>
+<style>
+body{font-family:system-ui,Tahoma,Arial;margin:0;background:#f3f7f4;color:#14332a}
+header{background:#0b6b4f;color:#fff;padding:18px}h1{margin:0;font-size:22px}header p{margin:4px 0 0;font-size:13px;opacity:.9}
+main{max-width:900px;margin:auto;padding:12px}section{background:#fff;border-radius:12px;padding:14px;margin:12px 0;box-shadow:0 1px 3px #0002}
+h2{margin:0 0 10px;font-size:18px;color:#0b6b4f}.grid{display:grid;grid-template-columns:repeat(auto-fit,minmax(200px,1fr));gap:10px}
+.card{border:1px solid #d6e5dc;border-radius:10px;padding:10px}.v{font-size:26px;font-weight:700}.l{font-size:14px}.s{font-size:11px;color:#58705f;margin-top:4px}
+table{width:100%;border-collapse:collapse;font-size:14px}th,td{padding:7px;border-bottom:1px solid #e3ece6;text-align:center}th{background:#e8f3ec}
+td:first-child{text-align:right}.r1{background:#bfe8cd;font-weight:700}.r2,.r3{background:#e2f3e8}.rx{background:#fbe3e0}.na{color:#a55}
+.src{font-size:12px;color:#58705f;margin-top:8px}
+</style></head><body>
+<header><h1>لوحة أرقام صيدلية فضلون</h1><p id="up"></p></header><main id="m"></main>
+<script>
+fetch('dashboard-data/data.json').then(r=>r.json()).then(d=>{
+const m=document.getElementById('m');document.getElementById('up').textContent='آخر تحديث: '+d.updated+' | '+d.note;
+const cards=a=>'<div class="grid">'+a.map(c=>'<div class="card"><div class="l">'+c.label+'</div><div class="v'+(c.value==='غير متاح'?' na':'')+'">'+c.value+'</div><div class="s">'+(c.as_of?c.as_of+' | ':'')+c.source+'</div></div>').join('')+'</div>';
+const sec=(t,h)=>m.insertAdjacentHTML('beforeend','<section><h2>'+t+'</h2>'+h+'</section>');
+sec('1. الموقع على جوجل',cards(d.site)+cards(d.search_console));
+sec('2. الجمهور والمنصات',cards(d.audience));
+const days=Object.keys(d.ranks[0].r);
+const cls=v=>v==='1'?'r1':(v==='2'||v==='3')?'r2':'rx';
+sec('3. ترتيب الخريطة (1 هو الأحسن)','<table><tr><th>البحث</th>'+days.map(x=>'<th>'+x+'</th>').join('')+'</tr>'+d.ranks.map(k=>'<tr><td>'+k.kw+'</td>'+days.map(x=>'<td class="'+cls(k.r[x])+'">'+k.r[x]+'</td>').join('')+'</tr>').join('')+'</table><div class="src">'+d.ranks_source+'</div>');
+sec('4. الكلمات الأكثر بحثا','<table><tr><th>الكلمة</th><th>بحث شهريا</th><th>صعوبة</th></tr>'+d.keywords.map(k=>'<tr><td>'+k.kw+'</td><td>'+k.vol+'</td><td>'+k.kd+'</td></tr>').join('')+'</table><div class="src">'+d.keywords_source+'</div>');
+sec('5. لوحة المحتوى: اتنشر فين ومتى','<table><tr><th>المحتوى</th><th>فين</th><th>متى</th><th>علامة الذكاء الاصطناعي</th></tr>'+d.content.map(c=>'<tr><td>'+c.item+'</td><td>'+c.where+'</td><td>'+c.when+'</td><td>'+c.ai_label+'</td></tr>').join('')+'</table><div class="src">'+d.content_source+'</div>');
+});
+</script></body></html>
