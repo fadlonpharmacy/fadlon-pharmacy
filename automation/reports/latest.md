@@ -1,6 +1,6 @@
 # SEO audit report
 
-Run: 2026-12-09 02:21 UTC
+Run: 2026-12-09 12:09 UTC
 Pages checked: 234 | sitemap URLs: 234 | issues: 31
 
 ## best_or_nearest_claim (30)
