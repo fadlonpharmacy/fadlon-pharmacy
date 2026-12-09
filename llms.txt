@@ -226,6 +226,7 @@
 - [أسئلة وأجوبة عن صيدلية سكن مصر الواحة](https://fadlonpharmacy.github.io/fadlon-pharmacy/pharmacy-sakan-misr-questions-answers.html)
 - [أسئلة وأجوبة عن صيدلية 800 فدان](https://fadlonpharmacy.github.io/fadlon-pharmacy/pharmacy-800-feddan-questions-answers.html)
 - [دليل صيدلية لسكان سكن مصر الواحة](https://fadlonpharmacy.github.io/fadlon-pharmacy/pharmacy-sakan-misr-al-waha-guide.html)
+- [دليل صيدلية لسكان 800 فدان](https://fadlonpharmacy.github.io/fadlon-pharmacy/pharmacy-800-feddan-guide.html)
 - [أسئلة وأجوبة عن صيدلية حدائق أكتوبر](https://fadlonpharmacy.github.io/fadlon-pharmacy/hadayek-october-questions-answers.html)
 - [أسئلة وأجوبة عن صيدلية في أكتوبر الجديدة](https://fadlonpharmacy.github.io/fadlon-pharmacy/new-october-pharmacy-questions-answers.html)
 - [أسئلة وأجوبة لسكان ابني بيتك](https://fadlonpharmacy.github.io/fadlon-pharmacy/ibny-beitak-pharmacy-questions-answers.html)
