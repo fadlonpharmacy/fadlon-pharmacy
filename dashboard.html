@@ -6,7 +6,7 @@ body{font-family:system-ui,Tahoma,Arial;margin:0;background:#f3f7f4;color:#14332
 header{background:#0b6b4f;color:#fff;padding:18px}h1{margin:0;font-size:22px}header p{margin:4px 0 0;font-size:13px;opacity:.9}
 main{max-width:900px;margin:auto;padding:12px}section{background:#fff;border-radius:12px;padding:14px;margin:12px 0;box-shadow:0 1px 3px #0002}
 h2{margin:0 0 10px;font-size:18px;color:#0b6b4f}.grid{display:grid;grid-template-columns:repeat(auto-fit,minmax(200px,1fr));gap:10px}
-.card{border:1px solid #d6e5dc;border-radius:10px;padding:10px}.v{font-size:26px;font-weight:700}.l{font-size:14px}.s{font-size:11px;color:#58705f;margin-top:4px}
+.card{border:1px solid #d6e5dc;border-radius:10px;padding:10px}.v{font-size:22px;font-weight:700}.l{font-size:14px}.s{font-size:11px;color:#58705f;margin-top:4px}
 table{width:100%;border-collapse:collapse;font-size:14px}th,td{padding:7px;border-bottom:1px solid #e3ece6;text-align:center}th{background:#e8f3ec}
 td:first-child{text-align:right}.r1{background:#bfe8cd;font-weight:700}.r2,.r3{background:#e2f3e8}.rx{background:#fbe3e0}.na{color:#a55}
 .src{font-size:12px;color:#58705f;margin-top:8px}
@@ -17,6 +17,7 @@ fetch('dashboard-data/data.json').then(r=>r.json()).then(d=>{
 const m=document.getElementById('m');document.getElementById('up').textContent='آخر تحديث: '+d.updated+' | '+d.note;
 const cards=a=>'<div class="grid">'+a.map(c=>'<div class="card"><div class="l">'+c.label+'</div><div class="v'+(c.value==='غير متاح'?' na':'')+'">'+c.value+'</div><div class="s">'+(c.as_of?c.as_of+' | ':'')+c.source+'</div></div>').join('')+'</div>';
 const sec=(t,h)=>m.insertAdjacentHTML('beforeend','<section><h2>'+t+'</h2>'+h+'</section>');
+sec('أهم ٥ أرقام',cards(d.top5.map(t=>({label:t.n+'. '+t.label,value:t.value,as_of:t.as_of,source:t.source+' | تحديث: '+t.update}))));
 sec('1. الموقع على جوجل',cards(d.site)+cards(d.search_console));
 sec('2. الجمهور والمنصات',cards(d.audience));
 const days=Object.keys(d.ranks[0].r);
