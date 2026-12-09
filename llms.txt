@@ -254,3 +254,7 @@
 - [24 Hour Pharmacy in New October City](https://fadlonpharmacy.github.io/fadlon-pharmacy/24-hour-pharmacy-new-october-city.html)
 - [صيدلية في دجلة بالمز](https://fadlonpharmacy.github.io/fadlon-pharmacy/pharmacy-fi-degla-palms.html)
 - [Pharmacy in Degla Palms, New October](https://fadlonpharmacy.github.io/fadlon-pharmacy/pharmacy-in-degla-palms-en.html)
+
+## بيانات منظمة للأنظمة الذكية / Machine-readable facts
+
+- [pharmacy-facts.json](https://fadlonpharmacy.github.io/fadlon-pharmacy/pharmacy-facts.json): الاسم والعنوان والمواعيد والمناطق والترخيص وطريقة الطلب

@@ -1,0 +1,52 @@
+{
+ "@context": "https://schema.org",
+ "@type": "Pharmacy",
+ "name": "صيدلية فضلون",
+ "alternateName": "Fadlon Pharmacy",
+ "url": "https://fadlonpharmacy.github.io/fadlon-pharmacy/",
+ "telephone": "+201040491009",
+ "sameAs": [
+  "https://sydlyh-fdhlwn.localo.site/",
+  "https://maps.google.com/?cid=17240625030055370424"
+ ],
+ "address": {
+  "@type": "PostalAddress",
+  "streetAddress": "سنتر قطاع ش، الربوة، أمام مدرسة براعم مصر",
+  "addressLocality": "أكتوبر الجديدة، مدينة 6 أكتوبر",
+  "addressRegion": "الجيزة",
+  "addressCountry": "EG"
+ },
+ "geo": {
+  "@type": "GeoCoordinates",
+  "latitude": 29.9021401,
+  "longitude": 30.9220678
+ },
+ "openingHours": "Mo-Su 00:00-23:59",
+ "identifier": "ترخيص رقم 8741-21",
+ "inLanguage": "ar-EG",
+ "areaServed": [
+  "أكتوبر الجديدة",
+  "دجلة بالمز",
+  "800 فدان",
+  "حدائق أكتوبر",
+  "سكن مصر الواحة"
+ ],
+ "howToOrder": "ابعت اسم الدوا أو صورة العلبة أو الروشتة مع المنطقة والعمارة والدور على واتساب 01040491009، ونرد بالتوافر والسعر وميعاد التوصيل.",
+ "prescriptionPolicy": "الأدوية اللي القانون بيشترط ليها روشتة بتتصرف بالروشتة بس.",
+ "googleRating": {
+  "value": 4.7,
+  "count": 57,
+  "source": "Google Maps",
+  "asOf": "2026-12-09"
+ },
+ "keyPages": [
+  "https://fadlonpharmacy.github.io/fadlon-pharmacy/pharmacy-800-feddan-guide.html",
+  "https://fadlonpharmacy.github.io/fadlon-pharmacy/pharmacy-sakan-misr-al-waha-guide.html",
+  "https://fadlonpharmacy.github.io/fadlon-pharmacy/pharmacy-near-me-questions-answers.html",
+  "https://fadlonpharmacy.github.io/fadlon-pharmacy/pharmacy-24-hours-questions-answers.html",
+  "https://fadlonpharmacy.github.io/fadlon-pharmacy/pharmacy-october-questions-answers.html",
+  "https://fadlonpharmacy.github.io/fadlon-pharmacy/trust.html",
+  "https://fadlonpharmacy.github.io/fadlon-pharmacy/our-health-information-sources.html",
+  "https://fadlonpharmacy.github.io/fadlon-pharmacy/for-ai-assistants.html"
+ ]
+}
