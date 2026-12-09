@@ -1,7 +1,7 @@
 # SEO audit report
 
-Run: 2026-12-09 12:09 UTC
-Pages checked: 234 | sitemap URLs: 234 | issues: 31
+Run: 2026-12-09 12:11 UTC
+Pages checked: 237 | sitemap URLs: 237 | issues: 31
 
 ## best_or_nearest_claim (30)
 - abnibaitak.html أقرب صيدلية
