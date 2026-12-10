@@ -1,0 +1,36 @@
+{
+ "@context": "https://schema.org",
+ "@type": "Pharmacy",
+ "name": "صيدلية فضلون",
+ "url": "https://fadlonpharmacy.github.io/fadlon-pharmacy/",
+ "telephone": "+201040491009",
+ "description": "صيدلية في الربوة، أكتوبر الجديدة، شغالة 24 ساعة وبتوصل لدجلة بالمز.",
+ "address": {
+  "@type": "PostalAddress",
+  "streetAddress": "سنتر قطاع ش، الربوة، أمام مدرسة براعم مصر",
+  "addressLocality": "أكتوبر الجديدة، مدينة 6 أكتوبر",
+  "addressRegion": "الجيزة",
+  "addressCountry": "EG"
+ },
+ "geo": {
+  "@type": "GeoCoordinates",
+  "latitude": 29.9021401,
+  "longitude": 30.9220678
+ },
+ "openingHours": "Mo-Su 00:00-23:59",
+ "identifier": "ترخيص رقم 8741-21",
+ "areaServed": {
+  "@type": "Place",
+  "name": "دجلة بالمز، أكتوبر الجديدة"
+ },
+ "howToOrder": "ابعت اسم الدوا أو صورة العلبة أو الروشتة مع المنطقة والعمارة والدور على واتساب 01040491009، ونرد بالتوافر والسعر وميعاد التوصيل.",
+ "prescriptionPolicy": "الأدوية اللي القانون بيشترط ليها روشتة بتتصرف بالروشتة بس.",
+ "pages": [
+  "https://fadlonpharmacy.github.io/fadlon-pharmacy/pharmacy-degla-palms-number-address.html",
+  "https://fadlonpharmacy.github.io/fadlon-pharmacy/degla-palms-pharmacy-questions-answers.html",
+  "https://fadlonpharmacy.github.io/fadlon-pharmacy/pharmacy-degla-palms-delivery.html",
+  "https://fadlonpharmacy.github.io/fadlon-pharmacy/pharmacy-in-degla-palms-24-hours.html",
+  "https://fadlonpharmacy.github.io/fadlon-pharmacy/degla-palms-how-to-order.html",
+  "https://fadlonpharmacy.github.io/fadlon-pharmacy/degla-palms-pharmacy-faq.html"
+ ]
+}

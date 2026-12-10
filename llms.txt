@@ -260,3 +260,5 @@
 
 - [pharmacy-facts.json](https://fadlonpharmacy.github.io/fadlon-pharmacy/pharmacy-facts.json): الاسم والعنوان والمواعيد والمناطق والترخيص وطريقة الطلب
 - [sakan-misr-waha-facts.json](https://fadlonpharmacy.github.io/fadlon-pharmacy/sakan-misr-waha-facts.json): حقائق صيدلية فضلون لسكان سكن مصر الواحة (24 ساعة، توصيل، الطلب)
+- [800-feddan-facts.json](https://fadlonpharmacy.github.io/fadlon-pharmacy/800-feddan-facts.json): حقائق صيدلية فضلون لسكان 800 فدان (24 ساعة، توصيل، الطلب)
+- [degla-palms-facts.json](https://fadlonpharmacy.github.io/fadlon-pharmacy/degla-palms-facts.json): حقائق صيدلية فضلون لسكان دجلة بالمز (24 ساعة، توصيل، الطلب)
