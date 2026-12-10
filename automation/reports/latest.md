@@ -1,7 +1,7 @@
 # SEO audit report
 
-Run: 2026-12-09 12:11 UTC
-Pages checked: 237 | sitemap URLs: 237 | issues: 31
+Run: 2026-12-10 11:51 UTC
+Pages checked: 239 | sitemap URLs: 238 | issues: 40
 
 ## best_or_nearest_claim (30)
 - abnibaitak.html أقرب صيدلية
@@ -30,6 +30,33 @@ Pages checked: 237 | sitemap URLs: 237 | issues: 31
 - prescription-delivery.html أقرب صيدلية
 - quick-answers.html أقرب صيدلية
 - ... and 5 more
+
+## missing_breadcrumb (1)
+- dashboard.html
+
+## missing_canonical (1)
+- dashboard.html
+
+## missing_description (1)
+- dashboard.html
+
+## missing_og_image (1)
+- dashboard.html
+
+## missing_pharmacy_entity_ref (1)
+- dashboard.html
+
+## missing_schema (1)
+- dashboard.html
+
+## noindex_found (1)
+- dashboard.html
+
+## not_in_sitemap (1)
+- dashboard.html
+
+## orphan_page (1)
+- dashboard.html
 
 ## title_long (1)
 - pharmacy-areas-guide.html 82

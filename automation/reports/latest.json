@@ -1,9 +1,18 @@
 {
- "run": "2026-12-09 12:11 UTC",
- "pages": 237,
- "sitemap_urls": 237,
+ "run": "2026-12-10 11:51 UTC",
+ "pages": 239,
+ "sitemap_urls": 238,
  "issues": {
   "best_or_nearest_claim": 30,
+  "missing_breadcrumb": 1,
+  "missing_canonical": 1,
+  "missing_description": 1,
+  "missing_og_image": 1,
+  "missing_pharmacy_entity_ref": 1,
+  "missing_schema": 1,
+  "noindex_found": 1,
+  "not_in_sitemap": 1,
+  "orphan_page": 1,
   "title_long": 1
  }
 }
