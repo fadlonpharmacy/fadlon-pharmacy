@@ -259,3 +259,4 @@
 ## بيانات منظمة للأنظمة الذكية / Machine-readable facts
 
 - [pharmacy-facts.json](https://fadlonpharmacy.github.io/fadlon-pharmacy/pharmacy-facts.json): الاسم والعنوان والمواعيد والمناطق والترخيص وطريقة الطلب
+- [sakan-misr-waha-facts.json](https://fadlonpharmacy.github.io/fadlon-pharmacy/sakan-misr-waha-facts.json): حقائق صيدلية فضلون لسكان سكن مصر الواحة (24 ساعة، توصيل، الطلب)
